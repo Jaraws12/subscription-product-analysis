@@ -296,9 +296,9 @@ This project uses a synthetic subscription dataset generated to model a realisti
 
 ---
 
-## Author
+## 👤 Author
 
-**Naveen Raj Kanagaraj** — Master of Science in Marketing Analysis, DePaul University
+**SWARAJ KUMAR SAHOO**  
+Data Analytics | Product Analytics | Data Science
 
-[LinkedIn](https://www.linkedin.com/in/naveen-raj-kanagaraj-8234b6352/) 
-[Tableau Public](https://public.tableau.com/app/profile/naveen.raj.kanagaraj/vizzes)
+GitHub: https://github.com/Jaraws12
