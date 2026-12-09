@@ -19,7 +19,7 @@ The largest drop-off occurs between the Trial and Paid
 stages, indicating trial conversion is the primary
 optimization opportunity.
 
-Author  : Naveen Raj
+Author  : swaraj
 ===========================================================
 */
 
