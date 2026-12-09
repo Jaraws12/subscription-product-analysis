@@ -22,7 +22,7 @@ Notes:
   they never became paying customers.
 - Trial conversion is analyzed separately in 01_funnel.sql.
 
-Author  : Naveen Raj
+Author  : swaraj
 ===========================================================
 */
 
