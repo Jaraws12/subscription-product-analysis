@@ -14,7 +14,7 @@ Business Questions:
 4. What is the average revenue?
 5. Is Variant B outperforming Variant A?
 
-Author  : Naveen Raj
+Author  : swaraj
 ===========================================================
 */
 
